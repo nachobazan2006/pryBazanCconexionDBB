@@ -23,15 +23,15 @@ namespace pryBazanCconexionDBB
             return conn;
         }
 
-        public bool ValidarUsuario(string mail, string contrasena)
+        public bool ValidarUsuario(string usuarioOMail, string contrasena)
         {
             using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
             {
                 conn.Open();
 
-                using (OleDbCommand cmd = new OleDbCommand("SELECT COUNT(*) FROM jugador WHERE mail = ? AND contraseña = ?", conn))
+                using (OleDbCommand cmd = new OleDbCommand("SELECT COUNT(*) FROM jugador WHERE (mail = ?) AND contraseña = ?", conn))
                 {
-                    cmd.Parameters.AddWithValue("@mail", mail);
+                    cmd.Parameters.AddWithValue("@mail", usuarioOMail);
                     cmd.Parameters.AddWithValue("@contrasena", contrasena);
 
                     int cantidad = (int)cmd.ExecuteScalar();

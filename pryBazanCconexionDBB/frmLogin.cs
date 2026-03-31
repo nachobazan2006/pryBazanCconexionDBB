@@ -55,7 +55,7 @@ namespace pryBazanCconexionDBB
             this.lblMail.Name = "lblMail";
             this.lblMail.Size = new System.Drawing.Size(42, 19);
             this.lblMail.TabIndex = 1;
-            this.lblMail.Text = "Mail:";
+            this.lblMail.Text = "Usuario o mail:";
             // 
             // lblContrasena
             // 
@@ -104,6 +104,7 @@ namespace pryBazanCconexionDBB
             // tmrBloqueo
             // 
             this.tmrBloqueo.Interval = 1000;
+            this.tmrBloqueo.Tick += new System.EventHandler(this.tmrBloqueo_Tick);
             // 
             // frmLogin
             // 
@@ -134,19 +135,19 @@ namespace pryBazanCconexionDBB
 
             if (txtMail.Text.Trim() == string.Empty && txtContrasena.Text.Trim() == string.Empty)
             {
-                lblMensaje.Text = "Faltan ingresar el mail y la contrasena.";
+                lblMensaje.Text = "Faltan ingresar el usuario o mail y la contrasena.";
                 return;
             }
 
             if (txtMail.Text.Trim() == string.Empty)
             {
-                lblMensaje.Text = "Falta ingresar el mail.";
+                lblMensaje.Text = "Falta ingresar el usuario o mail.";
                 return;
             }
 
             if (txtContrasena.Text.Trim() == string.Empty)
             {
-                lblMensaje.Text = "Falta ingresar la contraseña.";
+                lblMensaje.Text = "Falta ingresar la contraseÃ±a.";
                 return;
             }
 
@@ -181,7 +182,7 @@ namespace pryBazanCconexionDBB
                 return;
             }
 
-            lblMensaje.Text = "Mail o contrasena incorrectos. Intento " + intentosFallidos + " de 3.";
+            lblMensaje.Text = "Usuario, mail o contrasena incorrectos. Intento " + intentosFallidos + " de 3.";
         }
 
         private void IniciarBloqueoTemporal()
@@ -209,6 +210,7 @@ namespace pryBazanCconexionDBB
             txtMail.Enabled = true;
             txtContrasena.Enabled = true;
             btnIngresar.Enabled = true;
+            txtMail.Clear();
             txtContrasena.Clear();
             lblMensaje.Text = "Puede intentar nuevamente.";
         }

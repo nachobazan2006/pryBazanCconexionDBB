@@ -36,6 +36,7 @@
             // lblEstadoConexion
             // 
             this.lblEstadoConexion.AutoSize = true;
+            this.lblEstadoConexion.ForeColor = System.Drawing.SystemColors.Window;
             this.lblEstadoConexion.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEstadoConexion.Location = new System.Drawing.Point(246, 20);
             this.lblEstadoConexion.Name = "lblEstadoConexion";
@@ -50,9 +51,15 @@
             this.dgvBD.AllowUserToOrderColumns = true;
             this.dgvBD.AllowUserToResizeColumns = false;
             this.dgvBD.AllowUserToResizeRows = false;
+            this.dgvBD.BackgroundColor = System.Drawing.SystemColors.Window;
             this.dgvBD.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvBD.DefaultCellStyle.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.dgvBD.DefaultCellStyle.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            this.dgvBD.DefaultCellStyle.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             this.dgvBD.Location = new System.Drawing.Point(38, 119);
             this.dgvBD.Name = "dgvBD";
+            this.dgvBD.RowHeadersDefaultCellStyle.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.dgvBD.RowsDefaultCellStyle.ForeColor = System.Drawing.SystemColors.ControlText;
             this.dgvBD.Size = new System.Drawing.Size(698, 214);
             this.dgvBD.TabIndex = 1;
             this.dgvBD.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
@@ -64,7 +71,7 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.dgvBD);
             this.Controls.Add(this.lblEstadoConexion);
-            this.ForeColor = System.Drawing.SystemColors.Window;
+            this.ForeColor = System.Drawing.SystemColors.ControlText;
             this.Name = "frmPrincipal";
             this.Text = "Principal";
             this.Load += new System.EventHandler(this.frmPrincipal_Load);
