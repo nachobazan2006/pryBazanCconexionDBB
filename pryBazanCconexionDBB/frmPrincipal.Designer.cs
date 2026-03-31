@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             this.lblEstadoConexion = new System.Windows.Forms.Label();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.dgvBD = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvBD)).BeginInit();
             this.SuspendLayout();
             // 
             // lblEstadoConexion
@@ -43,27 +43,32 @@
             this.lblEstadoConexion.TabIndex = 0;
             this.lblEstadoConexion.Text = "..";
             // 
-            // dataGridView1
+            // dgvBD
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(38, 119);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(717, 214);
-            this.dataGridView1.TabIndex = 1;
-            this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            this.dgvBD.AllowUserToAddRows = false;
+            this.dgvBD.AllowUserToDeleteRows = false;
+            this.dgvBD.AllowUserToOrderColumns = true;
+            this.dgvBD.AllowUserToResizeColumns = false;
+            this.dgvBD.AllowUserToResizeRows = false;
+            this.dgvBD.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvBD.Location = new System.Drawing.Point(38, 119);
+            this.dgvBD.Name = "dgvBD";
+            this.dgvBD.Size = new System.Drawing.Size(698, 214);
+            this.dgvBD.TabIndex = 1;
+            this.dgvBD.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.dgvBD);
             this.Controls.Add(this.lblEstadoConexion);
             this.ForeColor = System.Drawing.SystemColors.Window;
             this.Name = "frmPrincipal";
             this.Text = "Principal";
             this.Load += new System.EventHandler(this.frmPrincipal_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvBD)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -72,7 +77,7 @@
         #endregion
 
         private System.Windows.Forms.Label lblEstadoConexion;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgvBD;
     }
 }
 

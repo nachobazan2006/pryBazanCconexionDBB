@@ -44,7 +44,7 @@ namespace pryBazanCconexionDBB
 
                 da.Fill(ds, "MiTablaTemporal");
 
-                dataGridView1.DataSource = ds.Tables["MiTablaTemporal"];
+                dgvBD.DataSource = ds.Tables["MiTablaTemporal"];
             }
             catch (Exception ex)
             {
